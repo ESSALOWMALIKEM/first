@@ -1,2 +1,2 @@
-pyTelegramBotAPI
-flask
+python-telegram-bot==21.6
+psycopg[binary]==3.2.3
