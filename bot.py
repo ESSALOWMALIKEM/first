@@ -12,7 +12,7 @@ logging.basicConfig(
     level=logging.INFO,
 )
 
-BOT_TOKEN = os.environ["8717532319:AAETVAbBO5V1f6HogI6m_BchhPIxxaGJ1ic"]
+BOT_TOKEN = os.environ["9017025212:AAGg1R7ReeZfQv2tr58kqDRz7OzV1anZyTg"]
 DATABASE_URL = os.environ["postgresql://userghost:igNXGfDat91eXOGXGIvO5FPZPC2Wed49@dpg-dco1di7lk1mc73dgq1c0-a/dbauthor"]
 
 
